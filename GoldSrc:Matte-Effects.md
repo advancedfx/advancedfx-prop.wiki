@@ -56,13 +56,13 @@ There's a few more cvars and commands you might want to mess around with:
 For even more commands just have a look at [[GoldSrc:Commands]].
 
 
-Finally use <tt>[[+mirv_recordmovie|GoldSrc:+mirv_recordmovie]]<tt> or <tt>[[mirv_recordmovie_start|GoldSrc:mirv_recordmovie_start]]</tt> / <tt>[[mirv_recordmovie_stop|GoldSrc:mirv_recordmovie_stop]]</tt> to start the effects going (and the custom tga dumping if set).
+Finally use <tt>[[+mirv_recordmovie|GoldSrc:+mirv_recordmovie]]</tt> or <tt>[[mirv_recordmovie_start|GoldSrc:mirv_recordmovie_start]]</tt> / <tt>[[mirv_recordmovie_stop|GoldSrc:mirv_recordmovie_stop]]</tt> to start the effects going (and the custom tga dumping if set).
 
 
 A tutorial on chromatography would be handy really for post-plugin trickory, but beyond the scope of the plugin manual really!
 
 
-== See also ==
+# See also
 
 * [[Home]]
 * [[mirv_matte_method<GoldSrc:mirv_matte_method]] - allows to switch to a visibility matte instead, useful
