@@ -65,5 +65,5 @@ A tutorial on chromatography would be handy really for post-plugin trickory, but
 # See also
 
 * [[Home]]
-* [[mirv_matte_method<GoldSrc:mirv_matte_method]] - allows to switch to a visibility matte instead, useful
+* [[mirv_matte_method|GoldSrc:mirv_matte_method]] - allows to switch to a visibility matte instead, useful
 * [[Tutorials]]
