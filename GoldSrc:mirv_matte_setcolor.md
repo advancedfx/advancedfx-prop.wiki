@@ -8,6 +8,6 @@ Example: To get a pure green matte type <tt>mirv_matte_setcolor 0 255 0</tt>
 
 # See also
 
-* [[GoldSrc:mirv_matte_setcolorf|mirv_matte_setcolorf]]
+* [[mirv_matte_setcolorf|GoldSrc:mirv_matte_setcolorf]]
 * [[GoldSrc:Matte Effects]]
 * [[GoldSrc:Commands]]
