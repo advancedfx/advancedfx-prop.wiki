@@ -9,9 +9,9 @@ Allows to enable output of images containing depth information:
 value | function | image | speed normal | speed sampled
 --- | --- | --- | --- | ----
 0 | none | n/a | n/a | n/a
-1 | linear | [![linear depth dump](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/300px-AfxGoldSrc_DepthDump_Linear.jpg)](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/AfxGoldSrc_DepthDump_Linear.jpg) | fast | fastest
-2 | logarithmic | [![loagrithmic depth dump](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/300px-AfxGoldSrc_DepthDump_Log.jpg)](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/AfxGoldSrc_DepthDump_Log.jpg) | slow | slow
-3 | Inverse (OpenGl) | [![inverse depth dump](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/300px-AfxGoldSrc_DepthDump_Gl.jpg)](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/AfxGoldSrc_DepthDump_Gl.jpg) | fastest | fast
+1 | linear | [![linear depth dump](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-AfxGoldSrc_DepthDump_Linear.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/AfxGoldSrc_DepthDump_Linear.jpg) | fast | fastest
+2 | logarithmic | [![loagrithmic depth dump](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-AfxGoldSrc_DepthDump_Log.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/AfxGoldSrc_DepthDump_Log.jpg) | slow | slow
+3 | Inverse (OpenGl) | [![inverse depth dump](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-AfxGoldSrc_DepthDump_Gl.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/AfxGoldSrc_DepthDump_Gl.jpg) | fastest | fast
 
 # Split Streams
 
