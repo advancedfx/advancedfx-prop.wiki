@@ -10,7 +10,7 @@ stream images:
 
 world | entity
 --- | ---
-[![world stream](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/300px-Mdt_screen_world.jpg)](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/Mdt_screen_world.jpg) | [![entity stream](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/300px-Mdt_screen_entitiy.jpg)](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/Mdt_screen_entitiy.jpg)
+[![world stream](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-Mdt_screen_world.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/Mdt_screen_world.jpg) | [![entity stream](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-Mdt_screen_entitiy.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/Mdt_screen_entitiy.jpg)
 
 
 # mirv_matte_method 2
@@ -21,7 +21,7 @@ stream images:
 
 world | entity
 --- | ---
-[![world stream](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/300px-Hlae_Alpha_Matte_World.jpg)](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/Hlae_Alpha_Matte_World.jpg) | [![entity stream](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/300px-Hlae_Alpha_Matte_Entity.jpg)](https://github.com/ripieces/advancedfx.org/blob/gh-pages/wiki/Hlae_Alpha_Matte_Entity.jpg)
+[![world stream](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-Hlae_Alpha_Matte_World.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/Hlae_Alpha_Matte_World.jpg) | [![entity stream](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-Hlae_Alpha_Matte_Entity.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/Hlae_Alpha_Matte_Entity.jpg)
 
 
 This mode is superior to keying in when it comes transparency and anti-aliasing.
