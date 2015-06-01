@@ -15,5 +15,6 @@ We suggest binding the non-toggling versions linked above instead.
 
 # See also
 
+* [[GoldSrc:Toggles]]
 * [[GoldSrc:Commands]]
 * [[GoldSrc:Zooming]]
