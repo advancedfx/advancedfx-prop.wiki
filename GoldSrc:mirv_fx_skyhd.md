@@ -3,7 +3,7 @@
 * **Default:** 0
 
 * **0 :** Off
-* **1 :** load a sky from files, as outputted by the [[HLAE Sky Manager|Sky Manager]]
+* **1 :** load a sky from files, as outputted by the [[HLAE Sky Manager|GoldSrc:Sky Manager]]
 * **2 :** for loading old HLAE skies
 
 You can change the sky bitmap files while the game is running. Just enter <tt>mirv_fx_skyhd 1</tt> into the console to make MDT reload / update the sky with the files from disk.
@@ -21,7 +21,7 @@ When enabled MDT will look in the folder where the HL.exe of your game is locate
 
 and use those to replace the skybox.
 
-You can use the [[HLAE Sky Manager|Sky Manager]] to assist you with migrating files from programs like Terragen.
+You can use the [[HLAE Sky Manager|GoldSrc:Sky Manager]] to assist you with migrating files from programs like Terragen.
 
 ## File Format
 
@@ -47,5 +47,5 @@ Some of these tutorials use the old HLAE Sky Format and thus you might need to u
 
 # See also
 
-* [[HLAE Sky Manager|Sky Manager]]
+* [[HLAE Sky Manager|GoldSrc:Sky Manager]]
 * [[GoldSrc:Commands]]
