@@ -2,11 +2,11 @@ This category lists most of the [[AfxHookSource]] console commands.
 
 # Command list
 
-[[mirv camexport|Source:mirv_camexport]]<br />
-[[mirv camimport|Source:mirv_camimport]]<br />
-[[mirv campath|Source:mirv_campath]]<br />
-[[mirv cvar unhide all|Source:mirv_cvar_unhide_all]]<br />
-[[mirv deathmsg|Source:mirv_deathmsg]]<br />
-[[mirv fov|Source:mirv_fov]]<br />
-[[mirv replace name|Source:mirv_replace_name]]<br />
-[[mirv snd timescale|Source:mirv_snd_timescale]]<br />
+[[mirv_camexport|Source:mirv_camexport]]<br />
+[[mirv_camimport|Source:mirv_camimport]]<br />
+[[mirv_campath|Source:mirv_campath]]<br />
+[[mirv_cvar_unhide_all|Source:mirv_cvar_unhide_all]]<br />
+[[mirv_deathmsg|Source:mirv_deathmsg]]<br />
+[[mirv_fov|Source:mirv_fov]]<br />
+[[mirv_replace_name|Source:mirv_replace_name]]<br />
+[[mirv_snd_timescale|Source:mirv_snd_timescale]]<br />
