@@ -8,5 +8,6 @@ This category lists most of the [[AfxHookSource]] console commands.
 [[mirv_cvar_unhide_all|Source:mirv_cvar_unhide_all]]<br />
 [[mirv_deathmsg|Source:mirv_deathmsg]]<br />
 [[mirv_fov|Source:mirv_fov]]<br />
+[[mirv_input|Source:mirv_input]]<br />
 [[mirv_replace_name|Source:mirv_replace_name]]<br />
 [[mirv_snd_timescale|Source:mirv_snd_timescale]]<br />
