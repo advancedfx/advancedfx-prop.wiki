@@ -29,7 +29,7 @@ Also known by it's former name MIRV Demo Tool (MDT), developed by [Mirvin_Monkey
 ## [[AfxHookSource]]
 
 * [[easy smooth camera paths|Source:mirv_campath]]
-* [[And a few more ...|GoldSrc:Commands]]
+* [[And a few more ...|Source:Commands]]
 
 # Download
 
