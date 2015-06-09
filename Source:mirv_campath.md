@@ -1,5 +1,16 @@
 This command allows to make campaths easily.
 
+# Demo type specific requirements
+
+## GOTV
+
+None, switch to free camera mode is recommended.
+
+## POV (in-eye) demos
+
+For POV demos you should switch to thirdperson mode and enable <tt>mirv_input camera</tt> mode as described  here:<br />
+[[mirv_input - Third person camera|Source:mirv_input#third-person-camera]]
+
 # Add camera points to the path
 
 <tt>mirv_campath add</tt>
@@ -64,7 +75,7 @@ Offsets the whole current path to start at the current time.
 
 <tt>mirv_campath edit duration _&gt;dValue&lt;_</tt>
 
-Sets a new duration for the path in seconds using the floating point value _&gt;dValue&lt;_. In the unlikely event that due to rescaling several points land on the same time, the value of the last point will be used (no interpolation is done),
+Sets a new duration for the path in seconds using the floating point value _&gt;dValue&lt;_. In the unlikely event that due to rescaling several points land on the same time, the value of the last point will be used (no interpolation is done).
 
 # See also
 
