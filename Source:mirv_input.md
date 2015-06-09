@@ -5,7 +5,8 @@
 Enables the camera input mode.
 
 * Overrides the game's camera.
-* The camera mode is suspended as long as the console is open.
+* The camera mode input is suspended as long as the console is open.
+* Camera mode supersedes <tt>[[mirv_campath|Source:mirv_campath]]</tt> .
 * For sensitivity control see <tt>mirv_input cfg</tt> bellow.
 
 Currently the key / mouse bindings are hard-coded as follows:
@@ -30,6 +31,19 @@ Currently the key / mouse bindings are hard-coded as follows:
 * **Increase overall speed** (double): <tt>+</tt>
 * **Decrease overall speed** (half): <tt>-</tt>
 
+* all keys not mentioned go through unmodified
+
+### Third person camera:
+
+For GOTV demos you should switch to free camera view and then execute:<br/>
+<tt>mirv_input camera</tt>
+
+For POV demos we recommend to execute the following commands:<br />
+<tt>sv_cheats 1</tt><br />
+<tt>[[mirv_cvar_unhide_all|Source:mirv_cvar_unhide_all]]</tt><br />
+<tt>thirdperson</tt><br />
+<tt>mirv_input camera</tt>
+
 ## <tt>mirv_input cfg</tt>
 
 Access to input mode configuration.
@@ -46,4 +60,5 @@ Ends current input mode(s).
 # See also
 
 * [[Source:Commands]]
+* [[mirv_campath|Source:mirv_campath]]
 
