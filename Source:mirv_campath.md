@@ -73,9 +73,9 @@ Offsets the whole current path to start at the current time.
 
 ## Scaling the duration of the path
 
-<tt>mirv_campath edit duration _&gt;dValue&lt;_</tt>
+<tt>mirv_campath edit duration _&lt;dValue&gt;_</tt>
 
-Sets a new duration for the path in seconds using the floating point value _&gt;dValue&lt;_. In the unlikely event that due to rescaling several points land on the same time, the value of the last point will be used (no interpolation is done).
+Sets a new duration for the path in seconds using the floating point value _&lt;dValue&gt;_. In the unlikely event that due to rescaling several points land on the same time, the value of the last point will be used (no interpolation is done).
 
 # See also
 
