@@ -12,7 +12,7 @@ Enables the camera input mode.
 Currently the key / mouse bindings are hard-coded as follows:
 
 * **End input mode**: [ESC]
-* **Ignore next key**: [CTRL]
+* **Ignore and pass through next key**: [CTRL]
 * **Reset view and speed**: [HOME],[NUMPAD 5]
 * **Move forward**: [W],[NUMPAD 8]
 * **Move backward**: [S], [NUMPAD 2]
