@@ -40,7 +40,6 @@ For GOTV demos you should switch to free camera view and then execute:<br/>
 
 For POV demos we recommend to execute the following commands:<br />
 <tt>sv_cheats 1</tt><br />
-<tt>[[mirv_cvar_unhide_all|Source:mirv_cvar_unhide_all]]</tt><br />
 <tt>thirdperson</tt><br />
 <tt>mirv_input camera</tt>
 
