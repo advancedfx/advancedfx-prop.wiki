@@ -12,3 +12,4 @@ This category lists most of the [[AfxHookSource]] console commands.
 [[mirv_input|Source:mirv_input]]<br />
 [[mirv_replace_name|Source:mirv_replace_name]]<br />
 [[mirv_snd_timescale|Source:mirv_snd_timescale]]<br />
+[[mirv_streams|Source:mirv_streams]]<br />
