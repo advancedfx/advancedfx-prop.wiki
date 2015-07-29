@@ -31,7 +31,7 @@ The meaning of these parameters is covered in [[GoldSrc:Render Settings]] and [[
 * **<tt>-gfxWidth &lt;UInt16&gt;</tt>** : Width of the resolution.
 * **<tt>-gfxHeight &lt;UInt16&gt;</tt>** : Height of the resolution.
 * **<tt>-gfxBpp &lt;Byte&gt;</tt>** : Bit depth, can be 16/24/32.
-* **<tt>-foreceAlpha &lt;Boolean&gt;</tt>** : Whether to force support of 8-bit alpha channel or not.
+* **<tt>-forceAlpha &lt;Boolean&gt;</tt>** : Whether to force support of 8-bit alpha channel or not.
 * **<tt>-optimizeDesktopRes &lt;Boolean&gt;</tt>** : This doesn't have any effect atm.
 * **<tt>-optimizeVisibilty &lt;Boolean&gt;</tt>** : Whether the game window visibility shall be optimized or not during recording (TOPMOST window if true and stuff like that), can be true/false).
 * **<tt>-fullScreen &lt;Boolean&gt;</tt>** : Whether to launch the game in fullscreen or not.
