@@ -17,6 +17,6 @@ Stop recording.
 # See also
 
 * [[mirv_camimport|Source:mirv_camimport]]
-* [[Camera_Motion_Data]]
+* [[Camera Motion Data]]
 * [[Source:Commands]]
 * [[AfxHookSource]]
