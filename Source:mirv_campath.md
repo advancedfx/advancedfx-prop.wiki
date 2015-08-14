@@ -27,6 +27,22 @@ If you enter 1 the path is enabled (or enter 0 to disable).
 
 Currently you need to add at least 4 points before you can enable the camera path.
 
+# Draw the current path on screen
+
+<tt>mirv_campath draw enabled _**0**|1_</tt>
+
+If you enter <tt>mirv_campath draw enabled 1</tt> the path will be drawn on screen, assuming that your modification is supported.
+
+## Supported modifications for mirv_campath draw
+
+* Counter-Strike: Global Offensice
+* Modifications similar to the Source SDK 2013, i.e. Counter-Strike: Source
+
+## System requirements
+
+* PixelShader version 2.0 must be supported
+* VertexShader version 2.0 must be supported
+
 # Clearing all points in the path
 
 <zz>mirv_campath clear</tt>
@@ -76,6 +92,16 @@ Offsets the whole current path to start at the current time.
 <tt>mirv_campath edit duration _&lt;dValue&gt;_</tt>
 
 Sets a new duration for the path in seconds using the floating point value _&lt;dValue&gt;_. In the unlikely event that due to rescaling several points land on the same time, the value of the last point will be used (no interpolation is done).
+
+# Keyframe selection tools
+
+Keyframes can be selected with <tt>mirv_campath select</tt>.
+
+Please enter it without further options in the console to list all available sub-commands and a few handy examples in the console.
+
+When keyframes are selected, then the <tt>mirv_campath clear</tt> and <tt>mirv_campath edit</tt> functions will be only applied to the selected keyframes. If none are selected they are applied to all keyframes. (So after clearing the selected keyframes no keyframes will be selected and thus you probably don't want to clear them again, since that would clear the whole path then).
+
+Selected keyframes / path parts will be shown in inverted colour if <tt>mirv_campath draw</tt> is enabeled.
 
 # See also
 
