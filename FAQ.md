@@ -1,4 +1,4 @@
-Please not that huge parts of the FAQ are specific to [[AfxHookGoldSrc]].
+Please note that huge parts of the FAQ are specific to [[AfxHookGoldSrc]].
 Someone needs to split the FAQ into general / AfxHookGoldSrc / AfxHookSource I guess :-)
 
 # New user
