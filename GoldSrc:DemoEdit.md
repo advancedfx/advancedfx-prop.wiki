@@ -59,7 +59,7 @@ Short description: Add <code>-demoedit</code> to the launchoptions of your mod.
 
 This is covered in the CamPath video tutorial linked above.
 
-**Note: On how to avoid stuttering / lagging of CAMPATHs / get them smooth see Camera is lagging or stuttering bellow.**
+**Note: On how to avoid stuttering / lagging of CAMPATHs / get them smooth see [[Camera is lagging or stuttering|GoldSrc:DemoEdit#Camera is lagging or stuttering]].**
 
 ## Flags entry
 
@@ -105,8 +105,8 @@ Here is a small checklist:
 * do not jump directly on the first CAMPATH event, instead jump some events or seconds before it and resume into the game before the first campath event is played
 * make sure that no other events are in between the CAMPATH events of a CAMPATH series
 * make sure the Flags entry of the first CAMPATH event is set to 1 and for the other events in the series set to 0
-* your campath might be too long (you can have up to 15 points in one path), see Problems when spliting CAMPATHs bellow
-* some Half-Life mods i.e. Day Of Defeat seem use an older Half-Life SDK version and therefore have no support for the CAMPATH events yet, however HLAE provides other tools, see Supported HL1 Modifications above.
+* your campath might be too long (you can have up to 15 points in one path), see [[Problems when splitting CAMPATHs|GoldSrc:DemoEdit#Problems when splitting CAMPATHs]] bellow
+* some Half-Life mods i.e. Day Of Defeat seem use an older Half-Life SDK version and therefore have no support for the CAMPATH events yet, however HLAE provides other tools, see [[Supported HL1 Modifications|GoldSrc:DemoEdit#Supported HL1 Modifications]] above.
 
 ## Camera is lagging or stuttering
 
@@ -140,7 +140,7 @@ cl_fixtimerate 7.5
 cl_clockreset 0.1
 ```
 
-## Problems when spliting CAMPATHs
+## Problems when splitting CAMPATHs
 
 You might want to have a look using the -demoedit launchoption and the viewdemo command at the cbble.dem that is included in the rar file (it contains all the changes that I have made to do the scences in the movie (you can save back the changes to the Demo you have made by simply using the Save button)).
 
@@ -174,7 +174,7 @@ The value to enter in the target field can be determined using the entities cons
 
 When the CAMERA event is placed, make sure that the entity (i.E. grenade) you want to track has been already spawned, otherwise it will not work.
 
-Tracking entities (objects or players) is also supported by the [[Half-Life Advanced Effects|HLAE]].
+Tracking entities (objects or players) is also supported by HLAE, see [[GoldSrc:Tracking]].
 
 # DemoEdit FAQ
 
@@ -201,7 +201,7 @@ You might also want to check the FAQ and tricks at the specific events.
 
 ## Field Of View
 
-This works for **true** HLTV demos only (meaning POV/in-eye demos with dem_forehltv 1 won't work, for a workaround see [this forum topic](http://advancedfx.org/forum/viewtopic.php?f=6&t=1601)).
+This works for **true** HLTV demos only (meaning POV/in-eye demos with dem_forehltv 1 won't work, for a workaround see [this forum topic](http://advancedfx.style-productions.net/forum/viewtopic.php?f=6&t=1601)).
 
 The Field Of View can be set using the <tt>FOV</tt> field present i.e. in the CAMPATH and CAMERA events.
 
