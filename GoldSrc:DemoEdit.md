@@ -59,7 +59,7 @@ Short description: Add <code>-demoedit</code> to the launchoptions of your mod.
 
 This is covered in the CamPath video tutorial linked above.
 
-**Note: On how to avoid stuttering / lagging of CAMPATHs / get them smooth see [[Camera is lagging or stuttering|GoldSrc:DemoEdit#Camera is lagging or stuttering]].**
+**Note: On how to avoid stuttering / lagging of CAMPATHs / get them smooth see [[Camera is lagging or stuttering|GoldSrc:DemoEdit#camera-is-lagging-or-stuttering]].**
 
 ## Flags entry
 
@@ -105,8 +105,8 @@ Here is a small checklist:
 * do not jump directly on the first CAMPATH event, instead jump some events or seconds before it and resume into the game before the first campath event is played
 * make sure that no other events are in between the CAMPATH events of a CAMPATH series
 * make sure the Flags entry of the first CAMPATH event is set to 1 and for the other events in the series set to 0
-* your campath might be too long (you can have up to 15 points in one path), see [[Problems when splitting CAMPATHs|GoldSrc:DemoEdit#Problems when splitting CAMPATHs]] bellow
-* some Half-Life mods i.e. Day Of Defeat seem use an older Half-Life SDK version and therefore have no support for the CAMPATH events yet, however HLAE provides other tools, see [[Supported HL1 Modifications|GoldSrc:DemoEdit#Supported HL1 Modifications]] above.
+* your campath might be too long (you can have up to 15 points in one path), see [[Problems when splitting CAMPATHs|GoldSrc:DemoEdit#problems-when-splitting-campaths]] bellow
+* some Half-Life mods i.e. Day Of Defeat seem use an older Half-Life SDK version and therefore have no support for the CAMPATH events yet, however HLAE provides other tools, see [[Supported HL1 Modifications|GoldSrc:DemoEdit#supported-hl1-modifications]] above.
 
 ## Camera is lagging or stuttering
 
