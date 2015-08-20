@@ -93,6 +93,12 @@ Offsets the whole current path to start at the current time.
 
 Sets a new duration for the path in seconds using the floating point value _&lt;dValue&gt;_. In the unlikely event that due to rescaling several points land on the same time, the value of the last point will be used (no interpolation is done).
 
+## Further editing tools
+
+There are further editing tools available (i.e. edit position / fov / angles of all or selected keyframes or rotate that path).
+
+To get a list and help for those enter <tt>mirv_campath edit</tt> into the console.
+
 # Keyframe selection tools
 
 Keyframes can be selected with <tt>mirv_campath select</tt>.
