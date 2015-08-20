@@ -5,6 +5,7 @@ This category lists most of the [[AfxHookSource]] console commands.
 [[mirv_camexport|Source:mirv_camexport]]<br />
 [[mirv_camimport|Source:mirv_camimport]]<br />
 [[mirv_campath|Source:mirv_campath]]<br />
+[[mirv_cvar_hack|Source:mirv_cvar_hack]]<br />
 [[mirv_cvar_unhide_all|Source:mirv_cvar_unhide_all]]<br />
 [[mirv_deathmsg|Source:mirv_deathmsg]]<br />
 [[mirv_fov|Source:mirv_fov]]<br />
