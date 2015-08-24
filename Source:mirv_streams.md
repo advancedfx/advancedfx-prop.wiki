@@ -46,6 +46,8 @@ It should display the _current value_.
 
 ## 2. Adding a normal stream
 
+A normal stream is simply a stream that doesn't have much possible settings, you can use it to record the view without special effects.
+
 Enter this in console to add a normal stream named _mynormal_:<br />
 <tt>mirv_streams add normal mynormal</tt>
 
