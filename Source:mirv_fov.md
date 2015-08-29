@@ -4,6 +4,15 @@ This command allows to set the Field Of View in degrees, where the argument eith
 
 The field of view value will be picked up by the campath features ([[mirv_campath|Source:mirv_campath]]). However for technical reasons it will be ignored by the camera import / export features ([[mirv_camexport|Source:mirv_camexport]] / [[mirv_camimport|Source:mirv_camimport]]).
 
+Except if you want your FOV to be overridden, be sure to set the <tt>mirv_fov default</tt> before replaying a [[mirv_campath|Source:mirv_campath]], since the camera settings are applied and overriden in the following order:
+
+1. mirv_campath
+2. mirv_camimport
+3. mirv_fov
+4. mirv_input camera
+
+
+
 # See also
 
 * [[Source:Commands]]
