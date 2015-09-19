@@ -15,9 +15,9 @@ Only Counter-Strike: Global Offensive is supported.
 
 # Things you should know
 
-While the preview shows the in-eye weapon and HUD, the streams recorded by <tt>mirv_streams record</tt> will not have in-eye weapon or HUD.
+While the preview always shows the in-eye weapon and HUD, if the streams recorded by <tt>mirv_streams record</tt>have in-eye weapon or HUD depends on their drawHud (default 0 (off)) and drawViewModel (default 1 (on)) options.
 
-You will notice that available sub-commands for <tt>mirv_streams edit</tt> are specific to the stream type you are editing. Meaning some streams have different options than others, some almost have no options.
+You will notice that available sub-commands for <tt>mirv_streams edit</tt> are specific to the stream type you are editing. Meaning some streams have different options than others, some have only a few options.
 
 # Built in command help / navigation
 
