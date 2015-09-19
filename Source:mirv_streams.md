@@ -105,7 +105,9 @@ Now for extra fun (let's pretend we hate weapon stickers), let's add a stream wi
 Here is an complete example how to record the streams set up above:
 
 First let's set the record name to _test_ (default is _untitled_):<br />
-<tt>mirv_streams record name test</tt>
+<tt>mirv_streams record name test_rec</tt>
+
+**Hint:** Alternatively you can set a full folderpath i.e. <tt>mirv_streams record name &quot;d:\myFolderPath&quot;</tt>!
 
 Now let's record:<br />
 <tt>host_framerate 60; host_timescale 0; [[mirv_snd_timescale|Source:mirv_snd_timescale]] 1; startmovie test wav; toggleconsole; mirv_streams record start</tt>
@@ -115,7 +117,7 @@ Now let's record:<br />
 Now stop the recording:<br />
 <tt>mirv_streams record end; endmovie; host_framerate 0</tt>
 
-If everything went well, you should have now the record files in the <tt>Counter-Strike Global Offensive\csgo</tt> folder.
+If everything went well, you should have now the record files in the <tt>Counter-Strike Global Offensive\test_rec</tt> folder (except if you set another folder path in the setps above, then they will be there).
 
 # See also
 
