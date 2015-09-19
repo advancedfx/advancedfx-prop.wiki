@@ -51,6 +51,9 @@ A normal stream is simply a stream that doesn't have much possible settings, you
 Enter this in console to add a normal stream named _mynormal_:<br />
 <tt>mirv_streams add normal mynormal</tt>
 
+Enter this in console to make the stream you just added draw the HUD:<br />
+<tt>mirv_streams edit mynormal drawHud 1</tt>
+
 Preview that stream using:<br />
 <tt>mirv_streams preview mynormal</tt>
 
