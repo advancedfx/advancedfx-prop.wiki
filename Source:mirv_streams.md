@@ -120,7 +120,8 @@ Now let's record:<br />
 Now stop the recording:<br />
 <tt>mirv_streams record end; endmovie; host_framerate 0</tt>
 
-If everything went well, you should have now the record files in the <tt>Counter-Strike Global Offensive\test_rec</tt> folder (except if you set another folder path in the setps above, then they will be there).
+If everything went well, you should have now the recorded image files in the <tt>Counter-Strike Global Offensive\test_rec</tt> folder (except if you set another folder path in the setps above, then they will be there).
+The test.wav audio file will be in the <tt>Counter-Strike Global Offensive\csgo</tt> folder, where startmovie put it.
 
 # See also
 
