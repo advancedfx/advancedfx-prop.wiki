@@ -2,12 +2,12 @@ This command allows blocking game sounds from being played, using wildcards. If 
 
 # Finding sounds to block
 
-<tt>Enter mirv_snd_filter debug 1</tt> into console to enable printing of all sounds starting to play in console. You can turn the spam off again using <tt>Enter mirv_snd_filter debug 0</tt>.
+Enter <tt>mirv_snd_filter debug 1</tt> into console to enable printing of all sounds starting to play in console. You can turn the spam off again using Enter <tt>mirv_snd_filter debug 0</tt>.
 
 # Block specific sounds
 
 Enter <tt>mirv_snd_filter block _&lt;mask&gt;_</tt> into console and replace _&lt;mask&gt;_ by a string that you want to match, which can contain the following special character sequences:
-* <tt>\\*</tt> is the wildcard character that matches any number of characters
+* <tt>\\*</tt> is the wildcard that matches any number of characters
 * <tt>\\\\</tt> is the \\ character, so if you want to match 1 backslash, you will have to write 2 of them
 
 ## Examples
