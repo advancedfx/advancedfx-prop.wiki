@@ -44,7 +44,7 @@ Currently the settings will be applied when the next death message is printed (w
 
 ### Control which player is highlighted
 
-Let's assume you want to highlgiht player PlayerName:
+Let's assume you want to highlight player PlayerName:
 
 Enable<br />
 <tt>mirv_deathmsg debug 1</tt>
