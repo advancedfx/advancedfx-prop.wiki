@@ -40,6 +40,31 @@ To restore the default behaviour enter:
 
 Currently the settings will be applied when the next death message is printed (whether blocked or not). Meaning don't be surprised if it takes that long to update your new settings.
 
+## Controlling highlighting
+
+### Control which player is highlighted
+
+Let's assume you want to highlgiht player PlayerName:
+
+Enable<br />
+<tt>mirv_deathmsg debug 1</tt>
+and wait until PlayerName does a kill, then write down the attackerUid (or wait until he gets killed and write down the victimUid) printed into console.
+
+Now if you want to highlight that player in the death notices use the _uid_ number you just noted down:
+
+Enter into console:<br />
+<tt>mirv_deathmsg highLightId _uid_</tt>
+
+### Disable highlighting
+
+Enter into console:<br />
+<tt>mirv_deathmsg highLightId 0</tt>
+
+### Restore default game behaviour
+
+Enter into console:<br />
+<tt>mirv_deathmsg highLightId -1</tt>
+
 # More options
 
 There are more options for the mirv_deathmsg command and it's subcommands, just enter the command / subcommand without parameters to get a help printed in console.
