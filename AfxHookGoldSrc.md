@@ -1,8 +1,28 @@
+[![AfxHookGoldSrc features image](https://github.com/ripieces/advancedfx/blob/wiki-files/300px-Hlae_features_image.jpg)](https://github.com/ripieces/advancedfx/blob/wiki-files/Hlae_features_image.jpg)
+
+# About
+
 AfxHookGoldSrc is HLAE's main and traditional hook for the GoldSrc engine (inlcudes Half-Life 1 / Counter-Strike 1.6 / Team Fortress Classic / any other Half-Life 1 modifications).
 
 # [[First Steps|GoldSrc:First Steps]]
 
 Installing HLAE and your first steps capturing images with sound!
+
+# Features
+
+* [[Sound export|GoldSrc:First Steps]]
+* [[Matte Effects|GoldSrc:Matte Effects]]
+* [[Sampling / motion blur|GoldSrc:Sampling System]]
+* [[Demo Tools|GoldSrc:Demo Tools]]
+* [[Depth Images|GoldSrc:mirv_movie_depthdump]]
+* [[wireframe|GoldSrc:mirv_movie_wireframe]]
+* [[Zooming|GoldSrc:Zooming]]
+* [[Tracking|GoldSrc:Tracking]]
+* [[dem_forcehltv fix|GoldSrc:dem_forcehltv fix]] (auto)
+* [[Crosshair fix|GoldSrc:Crosshair fix]] (auto)
+* [[Camera Motion Data]]
+* [[Show more frags in Counter-Strike|GoldSrc:mirv_cstrike_deathmsg]]
+* [[And many more ...|GoldSrc:Commands]]
 
 # [[Commands|GoldSrc:Commands]]
 
