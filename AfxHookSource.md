@@ -51,6 +51,11 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
+# Features
+
+* [[easy smooth camera paths|Source:mirv_campath]]
+* [[And a few more ...|Source:Commands]]
+
 # [[Commands|Source:Commands]]
 
 The command reference / list for AfxHookSource.
