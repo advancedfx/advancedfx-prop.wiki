@@ -52,6 +52,8 @@ Access to input mode configuration.
 * **<tt>mirv_input cfg ksens</tt>** : Get current keyboard sensitivity.
 * **<tt>mirv_input cfg ksens _&lt;dValue&gt;_</tt>** : Set keyboard sensitivity to floating point value _&lt;dValue&gt;_.
 
+There are many more fine grained options than those listed above, just enter only <tt>mirv_input cfg</tt> into console in order to list them.
+
 ## <tt>mirv_input end</tt>
 
 Ends current input mode(s).
