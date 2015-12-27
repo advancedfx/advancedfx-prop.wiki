@@ -8,9 +8,29 @@ AfxHookSource is a small hook for the Source engine for movie makers. It only ha
 
 Download form the official website ( http://advancedfx.org/ ) and extract the latest HLAE.
 
+## Loading Counter-Strike Global Offensive
+
+This is also available as YouTube tutorial by proutounz:<br />
+[![thumbnail](https://img.youtube.com/vi/NvOxxii8J88/default.jpg)https://youtu.be/NvOxxii8J88](https://youtu.be/NvOxxii8J88)
+
+Start HLAE.exe.
+
+Open the CS:GO launcher: <tt>HLAE -&gt; Menu -&gt; File -&gt; Launch CS:GO</tt>
+
+* Game: select the csgo.exe in the <tt>..\Steam\steamapps\common\Counter-Strike Global Offensive</tt> folder here.
+* Movie making config parent folder: allows to select the parent folder where your <tt>cfg</tt> folder will be created / located. Click the <tt>What's this?</tt> button for more help.
+* Graphic Resolution: allows to set resolution easily (this will just be added as command-line arguments to the game, so the actual results depend on the game).
+* Custom command line options: allows to set custom command line options to be passed to the game
+ * also add these: ...: You should leave this option checked in order to avoid risking VAC bans.
+
+Click Launch.
+If launching was successful you should see a console message by advancedfx.org.
+
+Don't join any VAC protected servers, that might get you VAC banned.
+
 ## Loading Counter-Strike Source
 
-Start hlae.exe.
+Start HLAE.exe.
 
 Open the custom loader: <tt>HLAE -> Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
 
@@ -23,24 +43,9 @@ If launching was successful you should see a console message by advancedfx.org.
 
 Don't join any VAC protected servers, that might get you VAC banned.
 
-## Loading Counter-Strike Global Offensive
-
-Start hlae.exe.
-
-Open the custom loader: <tt>HLAE -&gt; Menu -&gt; Tools -&gt; Developer -&gt; Customloader</tt>
-
-* HookDLL: select the <tt>AfxHookSource.dll</tt>
-* ProgramPath: select the csgo.exe in the <tt>..\Steam\steamapps\common\Counter-Strike Global Offensive</tt> folder.
-* CommandLine: <tt>-steam -insecure +sv_lan 1 -window -console</tt>
-
-Click okay.
-If launching was successful you should see a console message by advancedfx.org.
-
-Don't join any VAC protected servers, that might get you VAC banned.
-
 ## Loading Day Of Defeat Source
 
-Start hlae.exe.
+Start HLAE.exe.
 
 Open the custom loader: <tt>HLAE -&gt; Menu -&gt; Tools -&gt; Developer -&gt; Customloader </tt>
 
