@@ -40,6 +40,10 @@ To restore the default behaviour enter:
 
 Currently the settings will be applied when the next death message is printed (whether blocked or not). Meaning don't be surprised if it takes that long to update your new settings.
 
+## Clearing the feed
+
+You can clear the feed by setting <tt>mirv_deathmsg cfg noticeLifeTime 0</tt>. Then the next frag will make the death message feed clear. Don't forget to restore the default behaviour by setting <tt>mirv_deathmsg cfg noticeLifeTime -1</tt>. 
+
 ## Controlling highlighting
 
 ### Control which player is highlighted
@@ -64,6 +68,15 @@ Enter into console:<br />
 
 Enter into console:<br />
 <tt>mirv_deathmsg highLightId -1</tt>
+
+### Display highlighted player death messages longer
+
+For the highlighted player the death notice life time is calculated by <tt>localPlayerLifeTimeMod * noticeLifeTime</tt>. The default value for localPlayerLifeTimeMod is 1.5, the default value for noticeLifeTime is 5.0. You can set localPlayerLifeTimeMod to an different value using <tt>mirv_deathmsg cfg localPlayerLifeTimeMod</tt>. To restore the default behaviour set it to -1.
+
+## Viewing default values for items in mirv_deathmsg cfg
+
+If you enter mirv_deathmsg cfg alone, then you will see, that HLAE uses -1 to signal to use the default value for an item.
+The default value can be viewed in console by setting <tt>mirv_deathmsg debug 2</tt> and waiting for a frag to happen.
 
 # More options
 
