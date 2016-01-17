@@ -12,4 +12,5 @@ In order for this feature to work properly you might need to disable detail text
 
 # See also
 
+* [[GoldSrc:mirv_fx_viewmodel_lightmap]]
 * [[GoldSrc:Commands]]
