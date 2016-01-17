@@ -40,6 +40,21 @@ To restore the default behaviour enter:
 
 Currently the settings will be applied when the next death message is printed (whether blocked or not). Meaning don't be surprised if it takes that long to update your new settings.
 
+## Modify display time of specific death messages
+
+This is possible with the <tt>mirv_deathmsg modTime</tt> command.
+
+It is similar to the <tt>mirv_deathmsg block</tt> command described above, except that it takes an additional **multiplier value** argument that overrides the game's default multiplier value (<tt>mirv_deathmsg cfg localPlayerLifeTimeMod</tt> for highlighted frags, 1.0 for other frags). A negative multiplier value means blocking the message (so <tt>mirv_deathmsg modTime</tt>  is just a generalization of <tt>mirv_deathmsg block</tt>).
+
+The resulting death notice life time is [<tt>mirv_deathmsg cfg noticeLifeTime</tt>] * [multiplier value] for matched entries (if there are multiple matching entries, then the last entry's value is used, except if any of the entries has a negative value, then the entry is blocked).
+
+For example to display all death messages by player with id _uid_ 1.5 times as long as other messages (this is the default value for highlighted death messages) enter:<br />
+<tt>mirv_deathmsg modTime _uid_ * 1.5<br />
+mirv_deathmsg modTime * _uid_ 1.5</tt>
+
+**If you just want to control the highlighted death message duration alone, then there is a much easier way**, see 
+[[Display highlighted player death messages longer|Source:mirv_deathmsg#display-highlighted-player-death-messages-longer]]
+
 ## Clearing the feed
 
 You can clear the feed by setting <tt>mirv_deathmsg cfg noticeLifeTime 0</tt>. Then the next frag will make the death message feed clear. Don't forget to restore the default behaviour by setting <tt>mirv_deathmsg cfg noticeLifeTime -1</tt>. 
