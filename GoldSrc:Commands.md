@@ -66,6 +66,7 @@ This page lists most of the many HLAE / [[AfxHookGoldSrc]] console commands.
 [[mirv_fx_lightmap|GoldSrc:mirv_fx_lightmap]]<br />
 [[mirv_fx_noblend|GoldSrc:mirv_fx_noblend]]<br />
 [[mirv_fx_skyhd|GoldSrc:mirv_fx_skyhd]]<br />
+[[mirv_fx_viewmodel_lightmap|GoldSrc:mirv_fx_viewmodel_lightmap]]<br />
 [[mirv_fx_wh_additive|GoldSrc:mirv_fx_wh_additive]]<br />
 [[mirv_fx_wh_alpha|GoldSrc:mirv_fx_wh_alpha]]<br />
 [[mirv_fx_wh_enable|GoldSrc:mirv_fx_wh_enable]]<br />
