@@ -137,6 +137,8 @@ Next we tell it to manipulate the stream by making a stream suitable for the dep
 
 If you want to have the OpenEXR files with ZIP compression (probably slower) use <tt>toDepth24ZIP</tt> instead of <tt>toDepth24</tt>.
 
+Then depth value of the OpenEXR files will be between the stream's depthVal and dethValMax. If it's not exactly one of these values, then the depth value can be assumed to be the actual distance in inch from the camera. If the value is the minimum value (depthVal), then the distance is depthVal or less. If the value is the maximum value (depthValMax), the the distance is depthValMax or above.
+
 # See also
 
 * [[Source:Commands]]
