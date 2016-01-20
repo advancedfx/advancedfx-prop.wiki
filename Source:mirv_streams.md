@@ -124,6 +124,19 @@ If everything went well, you should have now the recorded image files in the <tt
 
 The test.wav audio file will be in the <tt>Counter-Strike Global Offensive\csgo</tt> folder, where startmovie put it. It's best practice to move it into the correct take sub folder (where the image sub folders go) every time you finished a new recording, because otherwise the .wav file will get overwritten when recording the next scene.
 
+## Adding a depth stream with up to 24bit precision (OpenEXR):
+
+First we tell HLAE to add a depth stream:<br />
+<tt>mirv_streams add depth mydepth24</tt><br />
+
+Next we tell it to raise the maximal distance to 8192.0 (we can do this, since we will have a lot more precision now):<br />
+<tt>mirv_streams edit mydepth24 depthValMax 8192.0</tt><br />
+
+Next we tell it to manipulate the stream by making a stream suitable for the depth24 capturing:<br />
+<tt>mirv_streams edit mydepth24 man toDepth24</tt><br />
+
+If you want to have the OpenEXR files with ZIP compression (probably slower) use <tt>toDepth24ZIP</tt> instead of <tt>toDepth24</tt>.
+
 # See also
 
 * [[Source:Commands]]
