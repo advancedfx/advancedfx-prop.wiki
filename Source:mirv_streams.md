@@ -124,7 +124,11 @@ If everything went well, you should have now the recorded image files in the <tt
 
 The test.wav audio file will be in the <tt>Counter-Strike Global Offensive\csgo</tt> folder, where startmovie put it. It's best practice to move it into the correct take sub folder (where the image sub folders go) every time you finished a new recording, because otherwise the .wav file will get overwritten when recording the next scene.
 
-## Adding a depth stream with up to 24bit precision (OpenEXR):
+## Adding a depth stream with up to 23bit precision (OpenEXR):
+
+**Please note:** It is **highly recommended to turn off in-game anti aliasing** when using depth24 / OpenEXR support, because several anti aliasing methods used are not neutral to the colour hue (which is crucial for the export, because it encodes the depth value into r,g,b and any method that doesn't treat those channels equally will cause problems).
+
+_Also please note, while the export is named depth24, the actual accuracy is 23 bits maximum. Depending on your garphic card and drivers the accuracy can be much lower, however with modern cards and drivers you should be close to the 23 bit maximum accuracy._
 
 First we tell HLAE to add a depth stream:<br />
 <tt>mirv_streams add depth mydepth24</tt><br />
