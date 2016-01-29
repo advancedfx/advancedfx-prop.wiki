@@ -6,11 +6,7 @@ Only Counter-Strike: Global Offensive is supported.
 
 # Current Limitations
 
-* Semi-transparent stuff is problematic
-* Special materials with special shaders like
-  * Ropes are problematic
-  * Tree leaves are problematic
-* Smoke will be hidden from entity and depth streams, however if you are fully in smoke, the game won't draw anything except the skybox
+* Special materials with special shaders can be problematic (inaccurate)
 * If you use startmovie to record images while recording with <tt>mirv_streams record</tt>, then the last stream will be in the startmovie images. So you should only record wav currently as in the example bellow.
 
 # Things you should know
@@ -126,7 +122,7 @@ The test.wav audio file will be in the <tt>Counter-Strike Global Offensive\csgo<
 
 ## Adding a depth stream with up to 23bit precision (OpenEXR):
 
-**Please note:** It is **highly recommended to turn off in-game anti aliasing** when using depth24 / OpenEXR support, because several anti aliasing methods used are not neutral to the colour hue (which is crucial for the export, because it encodes the depth value into r,g,b and any method that doesn't treat those channels equally will cause problems).
+**Please note:** _As of HLAE 2.5.7.0 the depth24 actions / streams **don't have anti aliasing enabled**, because that would cause unwanted artefacts with the colour coded depth information._
 
 _Also please note, while the export is named depth24, the actual accuracy is 23 bits maximum. Depending on your garphic card and drivers the accuracy can be much lower, however with modern cards and drivers you should be close to the 23 bit maximum accuracy._
 
