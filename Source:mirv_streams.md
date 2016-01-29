@@ -122,7 +122,7 @@ The test.wav audio file will be in the <tt>Counter-Strike Global Offensive\csgo<
 
 ## Adding a depth stream with up to 23bit precision (OpenEXR):
 
-**Please note:** _As of HLAE 2.5.7.0 the depth24 actions / streams **don't have anti aliasing enabled**, because that would cause unwanted artefacts with the colour coded depth information._
+**Please note:** When using OpenEXR / depth export *you currently need to disable any anti aliasing*, because that would cause unwanted artefacts with the colour coded depth information._
 
 _Also please note, while the export is named depth24, the actual accuracy is 23 bits maximum. Depending on your garphic card and drivers the accuracy can be much lower, however with modern cards and drivers you should be close to the 23 bit maximum accuracy._
 
