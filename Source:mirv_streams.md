@@ -103,7 +103,7 @@ Now for extra fun (let's pretend we hate weapon stickers), let's add a stream wi
 
 Here is an complete example how to record the streams set up above:
 
-First let's set the record name to _test_ (default is _untitled_):<br />
+First let's set the record name to _test_rec_ (default is _untitled_):<br />
 <tt>mirv_streams record name test_rec</tt>
 
 **Hint:** Alternatively you can set a full folderpath i.e. <tt>mirv_streams record name &quot;d:\myFolderPath&quot;</tt>!
