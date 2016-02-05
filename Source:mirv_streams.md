@@ -122,9 +122,24 @@ The test.wav audio file will be in the <tt>Counter-Strike Global Offensive\csgo<
 
 ## Adding a depth stream with up to 23bit precision (OpenEXR):
 
-**Please note:** When using OpenEXR / depth export *you currently need to disable any anti aliasing*, because that would cause unwanted artefacts with the colour coded depth information._
+_The actual accuracy is about 23 bits maximum. Depending on your graphic card and drivers the accuracy can be much lower, however with modern cards and drivers you should be close to the 23 bit maximum accuracy._
 
-_Also please note, while the export is named depth24, the actual accuracy is 23 bits maximum. Depending on your garphic card and drivers the accuracy can be much lower, however with modern cards and drivers you should be close to the 23 bit maximum accuracy._
+Then depth value of the OpenEXR files will be between the stream's depthVal and depthValMax. If it's not exactly one of these values, then the depth value can be assumed to be the actual distance in inch from the camera. If the value is the minimum value (depthVal), then the distance is depthVal or less. If the value is the maximum value (depthValMax), the the distance is depthValMax or above.
+
+There are two methods to get high precision depth / OpenEXR support:
+
+### OpenEXR depth stream - The preferred "modern" way
+
+Enter the following lines into console:<br />
+<tt>mirv_streams add depth myDepthF</tt><br />
+<tt>mirv_streams edit myDepthF depthValMax 8192.0</tt><br />
+<tt>mirv_streams edit myDetphF captureType depthF </tt><br />
+
+### OpenEXR depth stream - The oldschool way
+
+**Please note:**
+* When using this method *you need to disable any anti aliasing*, because that would cause unwanted artefacts with the colour coded depth information!
+* This oldschool method doesn't support alpha blending of depth values, it instead does a binary alpha test and either renders or discards the incoming pixels based on that.
 
 First we tell HLAE to add a depth stream:<br />
 <tt>mirv_streams add depth mydepth24</tt><br />
@@ -136,8 +151,6 @@ Next we tell it to manipulate the stream by making a stream suitable for the dep
 <tt>mirv_streams edit mydepth24 man toDepth24</tt><br />
 
 If you want to have the OpenEXR files with ZIP compression (probably slower) use <tt>toDepth24ZIP</tt> instead of <tt>toDepth24</tt>.
-
-Then depth value of the OpenEXR files will be between the stream's depthVal and dethValMax. If it's not exactly one of these values, then the depth value can be assumed to be the actual distance in inch from the camera. If the value is the minimum value (depthVal), then the distance is depthVal or less. If the value is the maximum value (depthValMax), the the distance is depthValMax or above.
 
 # See also
 
