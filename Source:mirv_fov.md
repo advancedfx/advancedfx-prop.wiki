@@ -17,7 +17,7 @@ Except if you want your FOV to be overridden, be sure to set the <tt>mirv_fov de
 
 You usually also want to enter <tt>mirv_fov handleZoom enabled 1</tt> which will make mirv_fov not override the zoomed fov for i.e. AWP in CS:GO.
 
-For other games than CS:GO you might need to adjust the threshold, enter <tt>mirv_fov handleZoom</tt> into console to get further help.
+For other games than CS:GO you might need to adjust the threshold (if their un-zoomed FOV is less than 90 degrees), enter <tt>mirv_fov handleZoom</tt> into console to get further help.
 
 # See also
 
