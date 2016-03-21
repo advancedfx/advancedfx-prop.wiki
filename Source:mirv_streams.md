@@ -4,6 +4,13 @@ This command accesses the HLAE / AfxHookSource streams system.
 
 Only Counter-Strike: Global Offensive is supported.
 
+# Feburary 17th CS:GO update
+
+Due to the February 17th CS:GO update, only rudimentary streams are supported (meaning on the matte / depths streams as before the big HLAE update smoke won't draw, transparent stuff will be problematic, cables/ropes won't draw and so on).
+
+For more info on how to use rudimentary streams see this forum thread:
+http://advancedfx.style-productions.net/forum/viewtopic.php?f=6&t=1785
+
 # Current Limitations
 
 * Special materials with special shaders can be problematic (inaccurate)
