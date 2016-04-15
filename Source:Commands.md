@@ -4,15 +4,18 @@ This category lists most of the [[AfxHookSource]] console commands.
 
 Command | Source 1 game support
 --- | ---
+[[mirv_aim|Source:mirv_aim]] | CS:GO
 [[mirv_camexport|Source:mirv_camexport]] | many
 [[mirv_camimport|Source:mirv_camimport]] | many
 [[mirv_campath|Source:mirv_campath]] | many
+[[mirv_cmd|Source:mirv_cmd]] | many
 [[mirv_cvar_hack|Source:mirv_cvar_hack]] | CS:GO + ?
 [[mirv_cvar_unhide_all|Source:mirv_cvar_unhide_all]] | CS:GO + ?
 [[mirv_deathmsg|Source:mirv_deathmsg]] | CS:GO
 [[mirv_fov|Source:mirv_fov]] | many
 [[mirv_gameoverlay|Source:mirv_gameoverlay]] | many
 [[mirv_input|Source:mirv_input]] | many
+[[mirv_listentities|Source:mirv_listentities]] | CS:GO
 [[mirv_replace_name|Source:mirv_replace_name]] | CS:GO
 [[mirv_skip|Source:mirv_skip]] | CS:GO + ?
 [[mirv_snd_filter|Source:mirv_snd_filter]] | CS:GO
