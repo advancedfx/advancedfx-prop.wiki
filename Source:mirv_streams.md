@@ -6,10 +6,8 @@ Only Counter-Strike: Global Offensive is supported.
 
 # Feburary 17th CS:GO update
 
-Due to the February 17th CS:GO update, only rudimentary streams are supported (meaning on the matte / depths streams as before the big HLAE update smoke won't draw, transparent stuff will be problematic, cables/ropes won't draw and so on).
-
-For more info on how to use rudimentary streams see this forum thread:
-http://advancedfx.style-productions.net/forum/viewtopic.php?f=6&t=1785
+Due to the February 17th CS:GO update, the streams are much less accurate than they used to before (meaning on the matte / depths streams as before the big HLAE update smoke won't draw, transparent stuff will be problematic, cables/ropes won't draw and so on).
+While we could try to fix it on our own (which is very difficult and not guaranteed to succeed due to the natuer of the changes), every update by Valve could easily break it again. That is why we asked Valve for help through different e-mails and [on Twitter]([test](https://twitter.com/dtugend/status/700669548115066880)), but we got ignored so far.
 
 # Current Limitations
 
@@ -145,6 +143,8 @@ Enter the following lines into console:<br />
 If you want to have the OpenEXR files with ZIP compression (probably slower), then use <tt>depthFZIP</tt> instead of <tt>depthF</tt>.
 
 ### OpenEXR depth stream - The oldschool way
+
+**This option is not available at the moment, due to the February 17th CS:GO update!**
 
 **Please note:**
 * When using this method *you need to disable any anti aliasing*, because that would cause unwanted artefacts with the colour coded depth information!
