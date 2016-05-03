@@ -1,4 +1,10 @@
-This command is for listening the entities known to the engine when the command is issued.
+This command is for listing the entities known to the engine when the command is issued.
+
+# Supported Games
+
+Only Counter-Strike: Global Offensive is supported.
+
+# Usage
 
 When entered the command prints a line for each entity known. The first line contains the information about what is printed in each line, currently this mostly is:
 
