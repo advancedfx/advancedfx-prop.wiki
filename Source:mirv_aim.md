@@ -71,6 +71,8 @@ index (distance): className::enitityName playerName
 497 (2038.314745): weapon_glock:: [n/a]
 ```
 
+The idea is to look at the distance from the camera to the entity origin, which is the second number in the round brackets.
+
 You will notice that there are more players in the game than we saw with the other method. This is because we are using a GOTV demo. With the info form <tt>voice_show_mute</tt> above , we can conclude what is what:
 
 * #1 is probalby the entity for the GOTV viewer (you), the reason it's so far away is because the net origin is not updated (only the view origin is), the view origin is actually pretty close to your camera.
