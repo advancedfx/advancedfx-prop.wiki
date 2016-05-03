@@ -119,6 +119,8 @@ If you want the camera re-aiming to be smoother, just disable snapTo:
 
 Don't forget to end mirv_input camera mode ;)
 
+**Note:** You can change / control the aiming system based on current (game) time through it's commands using [[mirv_cmd|Source:mirv_cmd]] / [Valve's demoui PlayCommands](https://developer.valvesoftware.com/wiki/Demo_Recording_Tools#Demo_editor).
+
 # See also
 
 * [[Source:Commands]]
