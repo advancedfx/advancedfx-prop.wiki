@@ -7,7 +7,7 @@ Only Counter-Strike: Global Offensive is supported.
 # Feburary 17th CS:GO update
 
 Due to the February 17th CS:GO update, the streams are much less accurate than they used to before (meaning on the matte / depths streams as before the big HLAE update smoke won't draw, transparent stuff will be problematic, cables/ropes won't draw and so on).
-While we could try to fix it on our own (which is very difficult and not guaranteed to succeed due to the natuer of the changes), every update by Valve could easily break it again. That is why we asked Valve for help through different e-mails and [on Twitter]([test](https://twitter.com/dtugend/status/700669548115066880)), but we got ignored so far.
+While we could try to fix it on our own (which is very difficult and not guaranteed to succeed due to the natuer of the changes), every update by Valve could easily break it again. That is why we asked Valve for help through different e-mails and [on Twitter](https://twitter.com/dtugend/status/700669548115066880), but we got ignored so far.
 
 # Current Limitations
 
