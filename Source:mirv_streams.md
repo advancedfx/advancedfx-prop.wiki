@@ -12,7 +12,6 @@ While we could try to fix it on our own (which is very difficult and not guarant
 # Current Limitations
 
 * Special materials with special shaders can be problematic (inaccurate)
-* If you use startmovie to record images while recording with <tt>mirv_streams record</tt>, then the last stream will be in the startmovie images. So you should only record wav currently as in the example bellow.
 
 # Things you should know
 
@@ -114,16 +113,14 @@ First let's set the record name to _test_rec_ (default is _untitled_):<br />
 **Hint:** Alternatively you can set a full folderpath i.e. <tt>mirv_streams record name &quot;d:\myFolderPath&quot;</tt>!
 
 Now let's record:<br />
-<tt>host_framerate 60; host_timescale 0; [[mirv_snd_timescale|Source:mirv_snd_timescale]] 1; startmovie test wav; toggleconsole; mirv_streams record start</tt>
+<tt>host_framerate 60; host_timescale 0; [[mirv_snd_timescale|Source:mirv_snd_timescale]] 1; mirv_streams record start</tt>
 
 ... record a bit (and be prepared for **epileptic seizures**, because the images will change fast on screen) ...
 
 Now stop the recording:<br />
-<tt>mirv_streams record end; endmovie; host_framerate 0</tt>
+<tt>mirv_streams record end; host_framerate 0</tt>
 
-If everything went well, you should have now the recorded image files in the <tt>Counter-Strike Global Offensive\test_rec</tt> folder (except if you set another folder path in the setps above, then they will be there).
-
-The test.wav audio file will be in the <tt>Counter-Strike Global Offensive\csgo</tt> folder, where startmovie put it. It's best practice to move it into the correct take sub folder (where the image sub folders go) every time you finished a new recording, because otherwise the .wav file will get overwritten when recording the next scene.
+If everything went well, you should have now the recorded image files and the audio file in the <tt>Counter-Strike Global Offensive\test_rec</tt> folder (except if you set another folder path in the setps above, then they will be there).
 
 ## Adding a depth stream with up to 23bit precision (OpenEXR):
 
