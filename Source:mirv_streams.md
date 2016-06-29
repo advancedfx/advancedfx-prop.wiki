@@ -115,7 +115,7 @@ First let's set the record name to _test_rec_ (default is _untitled_):<br />
 Now let's record:<br />
 <tt>host_framerate 60; host_timescale 0; [[mirv_snd_timescale|Source:mirv_snd_timescale]] 1; mirv_streams record start</tt>
 
-... record a bit (and be prepared for **epileptic seizures**, because the images will change fast on screen) ...
+... record a bit ...
 
 Now stop the recording:<br />
 <tt>mirv_streams record end; host_framerate 0</tt>
