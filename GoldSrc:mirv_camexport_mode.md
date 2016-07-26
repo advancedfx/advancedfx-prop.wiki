@@ -6,7 +6,6 @@ On the advancedfx.org download page you can find several plugins / scripts that 
 
 The file will contain a skeleton with only one single bone.
 The bone origin (head) is the view origin and the bone's end site (tip) points 1 Unit into the forward direction.
-Valve defines 1 Unit in H-L 1 / CS 1.6 as 1 Inch. 
 
 * **0 :** no camera motion data is exported
 * **1 :** the current view (center) is exported
