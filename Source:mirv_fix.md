@@ -8,6 +8,16 @@ Syntax: <tt>mirv_fix blockObserverTarget _**0**|1_</tt>
 * **0**: default, don't block
 * **1**: enable block
 
+# mirv_fix oldDuckFix
+
+For CS:GO only, can fix player stuck in duck for old demos.
+
+Syntax: <tt>mirv_fix oldDuckFix _**0**|1_</tt>
+* **0**: default, don't block (no fix)
+* **1**: enable block (fix)
+
+
+
 # See also
 
 * [[Source:Commands]]
