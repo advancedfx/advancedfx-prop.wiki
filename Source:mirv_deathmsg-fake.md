@@ -59,7 +59,7 @@ bind x fake
 ## Scheduling mirv_deathmsg fake to be executed on a specific time:
 
 1. You can use demoui PlayCommands, this way you can schedule the mirv_deathmsg fake command as you would have typed in console, I recommend this way, also it can be saved with a demo, for more info see: https://developer.valvesoftware.com/wiki/Demo_Recording_Tools#Demo_editor
-2. There is the HLAE command mirv_cmd, which allows to schedule commands too, however it suffers from the quotation escaping problem, just like bind does.
+2. There is the HLAE command [[mirv_cmd|Source:mirv_cmd]], which allows to schedule commands too, however it suffers from the quotation escaping problem, just like bind does.
 
 # See also
 
