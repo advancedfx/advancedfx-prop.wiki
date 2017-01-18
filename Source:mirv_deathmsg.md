@@ -93,6 +93,10 @@ For the highlighted player the death notice life time is calculated by <tt>local
 If you enter mirv_deathmsg cfg alone, then you will see, that HLAE uses -1 to signal to use the default value for an item.
 The default value can be viewed in console by setting <tt>mirv_deathmsg debug 2</tt> and waiting for a frag to happen.
 
+# <tt>mirv_deathmsg fake</tt>
+
+This sub-command allows faking death notifications, for more information see [[mirv_deathmsg fake|Source:mirv_deathmsg fake]].
+
 # More options
 
 There are more options for the mirv_deathmsg command and it's subcommands, just enter the command / subcommand without parameters to get a help printed in console.
