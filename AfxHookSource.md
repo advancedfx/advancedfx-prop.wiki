@@ -67,6 +67,10 @@ Don't join any VAC protected servers, that might get you VAC banned.
 
 The command reference / list for AfxHookSource.
 
+# Guides
+
+[[Smoother Demos|Source:Smoother Demos]]
+
 # Camexport / Camimport Video Tutorials
 
 Please not that these features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead!
