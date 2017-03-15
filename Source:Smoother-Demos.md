@@ -4,11 +4,11 @@
 
 ## 1.
 
-Don't use the game's highlight feature, always use playdemo.
+Don't use the game's highlight feature, always use playdemo or demoui.
 
 ## 2.
 
-Load the demo with playdemo - if it's choppy, load it again with playdemo right away!
+Load the demo with playdemo or demoui - if it's choppy, load it again with playdemo or demoui right away!
 
 ## 3.
 
