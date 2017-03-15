@@ -33,7 +33,7 @@ Do not do **3.** and **4.** shortly before recording, since the fixes need some 
 
 ## 6.
 
-The next / previous tick buttons next to resume / pause in demoui can cause cl_interpolate 0, either don't use them or check cl_interpolate!
+The next / previous tick buttons next to resume / pause in demoui can cause cl_interpolate 0, either don't use them or make sure cl_interpolate is 1!
 
 # See also
 
