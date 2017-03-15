@@ -23,6 +23,9 @@ For CS:GO only, allows to raise / set the FPS limit for physics (i.e. rag dolls,
 Syntax: <tt>mirv_fix oldDuckFix _\<fValue\>_</tt>
 * **_\<fValue\>_**: Floating point or integer value to set as new limit (CS:GO's default is 9999 at the moment).
 
+# mirv_fix playerAnimState
+
+See [[Smoother Demos|Source:Smoother Demos]]
 
 # See also
 
