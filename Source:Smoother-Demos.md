@@ -31,6 +31,10 @@ If you see them do what the message suggests! (If you want more info, use <tt>mi
 
 Do not do **3.** and **4.** shortly before recording, since the fixes need some demo time, in order to catch up!
 
+## 6.
+
+The next / previous tick buttons next to resume / pause in demoui can cause cl_interpolate 0, either don't use them or check cl_interpolate!
+
 # See also
 
 * [[AfxHookSource]]
