@@ -83,3 +83,8 @@ http://www.youtube.com/view_play_list?p=6A6D7C24BCDA5A6F by msthavoc
 
 http://www.youtube.com/view_play_list?p=A9DD1543240A0C5D by msthavoc
 
+# Dis you know?
+
+## Easy wallhack
+
+For CS:GO you can enable an easy wallhack by using `exec afx/wh` in console and following the instructions printed in the console.
