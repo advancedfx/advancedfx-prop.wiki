@@ -1,8 +1,6 @@
 # [[General FAQ|FAQ]]
 
 This FAQ is GoldSrc (Half-Life 1, Counter-Strike 1.6, ...) specifc, the general [[FAQ can be found here|FAQ]].
-Please note that huge parts of the FAQ are specific to [[AfxHookGoldSrc]].
-Someone needs to split the FAQ into general / AfxHookGoldSrc / AfxHookSource I guess :-)
 
 # New user
 
