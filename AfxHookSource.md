@@ -69,21 +69,21 @@ The command reference / list for AfxHookSource.
 
 # Guides
 
-[[Smoother Demos|Source:Smoother Demos]]
+## [[Smoother Demos|Source:Smoother Demos]]
 
-# Camexport / Camimport Video Tutorials
+## Camexport / Camimport Video Tutorials
 
 Please not that these features are for advanced users, normal users might want to use [[mirv_campath|Source:mirv_campath]] instead!
 
-## English
+### English
 
 http://www.youtube.com/view_play_list?p=6A6D7C24BCDA5A6F by msthavoc
 
-## German
+### German
 
 http://www.youtube.com/view_play_list?p=A9DD1543240A0C5D by msthavoc
 
-# Dis you know?
+# Did you know?
 
 ## Easy wallhack
 
