@@ -87,4 +87,4 @@ http://www.youtube.com/view_play_list?p=A9DD1543240A0C5D by msthavoc
 
 ## Easy wallhack
 
-For CS:GO you can enable an easy wallhack by using `exec afx/wh` in console and following the instructions printed in the console.
+For CS:GO you can enable an easy wallhack by using `exec afx/wh` in console and following the instructions printed in the console. Works best with GOTV demos.
