@@ -8,13 +8,6 @@ If you are new to AfxHookGoldSrc try to follow this tutorial first, it usually s
 
 # Errors and problems
 
-## The game crashes / crashes upon recording / HLAE crashes / doesn't seem too hook (I see no message in the console)
-
-* Updates to the game (when not in Steam's Offline mode) may break HLAE. Make sure you have the latest HLAE version and that your game is fully up to date
-* Make sure that you have extracted all files from the download into a folder you like (i.e. on your Desktop).
-* start the game without HLAE once so that Steam has a chance to update the hw.dll and other files, then try with HLAE again
-* make sure you are not signed in any BETA: First right click Half-Life in Steam library, select Properties and check the BETAS tab. Then do the same for any modification you have installed (i.e. Counter-Strike). Be sure to let Steam complete the updating of the game(s) in case you have to sign out of the BETA(s).
-
 ## Random crashes with viewdemo / demoedit
 
 In case you are using [[-demoedit|GoldSrc:DemoEdit|]] the crash might be unrelated to HLAE and instead caused by viewdemo / -demoedit. DemoEdit may simply consume too much memory and also has some bugs, which probably is why it's hidden in the game by default.
