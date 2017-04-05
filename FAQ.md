@@ -15,6 +15,17 @@ Make sure you extracted _all_ files and folders from the latest HLAE download.
 * start the game without HLAE once so that Steam has a chance to update the files, then try with HLAE again
 * make sure you are not signed in any BETA: First right click the game in Steam library, select Properties and check the BETAS tab. Then do the same for any modification you have installed. Be sure to let Steam complete the updating of the game(s) in case you have to sign out of the BETA(s).
 
+## Image injection failed / Launch failed
+
+This is usually caused by Anti Cheat or sometimes Anti Virus software.
+
+The following programs are known to cause problems with HLAE:
+- ChallangeMe.gg Anit Cheat client, see this link.
+- Faceit Anti Cheat
+- Comodo Cloud Anti-Virus
+
+Please try to add an exception for HLAE / temporary disable or uninstall the Anti Cheat.
+
 # Game (engine) specific problems
 
 ## [[Source engine|Source:FAQ]]
