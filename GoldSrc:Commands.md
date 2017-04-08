@@ -108,6 +108,7 @@ This page lists most of the many HLAE / [[AfxHookGoldSrc]] console commands.
 [[mirv_noadverts|GoldSrc:mirv_noadverts]]<br />
 [[mirv_recordmovie_start|GoldSrc:mirv_recordmovie_start]]<br />
 [[mirv_recordmovie_stop|GoldSrc:mirv_recordmovie_stop]]<br />
+[[mirv_tas_mode|GoldSrc:mirv_tas_mode]]<br />
 [[mirv_sample_enable|GoldSrc:mirv_sample_enable]]<br />
 [[mirv_sample_exposure|GoldSrc:mirv_sample_exposure]]<br />
 [[mirv_sample_sps|GoldSrc:mirv_sample_sps]]<br />
